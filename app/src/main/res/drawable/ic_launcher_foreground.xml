@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A phone with a touch on its screen: the Windows app's icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeWidth="3.6" android:pathData="M42.5,25h23a5,5 0 0 1 5,5v48a5,5 0 0 1 -5,5h-23a5,5 0 0 1 -5,-5v-48a5,5 0 0 1 5,-5z">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:startX="54" android:startY="23" android:endX="54" android:endY="85" android:type="linear" android:startColor="#6366F1" android:endColor="#0EA5E9" />
+        </aapt:attr>
+    </path>
+    <path android:strokeWidth="2.8" android:strokeColor="#38BDF8" android:pathData="M54,42.5a15.5,15.5 0 1 1 -0.01,0z" android:fillColor="#101A2E" />
+    <path android:strokeWidth="2.6" android:strokeColor="#38BDF8" android:pathData="M54,48.8a9.2,9.2 0 1 1 -0.01,0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M54,53.8a4.2,4.2 0 1 1 -0.01,0z" />
+</vector>

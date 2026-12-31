@@ -1,0 +1,33 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+build/
+bin/
+local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Claude Code worktrees and local settings
+.claude/
+
+# Packages
+dist/
+*.apk
+*.aab
+
+# Signing and secrets: never in the repo
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+.env
+
+# Python
+__pycache__/
